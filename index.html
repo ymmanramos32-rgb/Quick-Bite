@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickBite Fast Food</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+/* NOTICE BANNER */
+
+.notice{
+background:#ffcc00;
+color:black;
+text-align:center;
+padding:12px;
+font-weight:bold;
+font-size:18px;
+letter-spacing:1px;
+}
+
+/* BACKGROUND */
+
+body{
+background-image:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+color:white;
+}
+
+.overlay{
+background:rgba(0,0,0,0.7);
+min-height:100vh;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:40px;
+background:linear-gradient(90deg,#ff3c38,#ff8c00);
+}
+
+header h1{
+font-size:42px;
+}
+
+/* NAV */
+
+nav{
+text-align:center;
+background:#111;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:0 20px;
+text-decoration:none;
+font-weight:bold;
+font-size:17px;
+}
+
+nav a:hover{
+color:#ffb703;
+}
+
+/* SECTION */
+
+section{
+padding:50px;
+text-align:center;
+}
+
+/* MENU */
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+color:black;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 4px 15px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:170px;
+object-fit:cover;
+}
+
+.price{
+color:#d62828;
+font-weight:bold;
+font-size:18px;
+margin-bottom:10px;
+}
+
+/* FORM */
+
+form{
+max-width:420px;
+margin:auto;
+background:white;
+color:black;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.4);
+}
+
+form input, form select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#ff3c38;
+color:white;
+border:none;
+padding:12px;
+width:100%;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#c1121f;
+}
+
+/* INFO BOXES */
+
+.info-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.info-box{
+background:white;
+color:black;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.4);
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+/* EDUCATIONAL NOTICE */
+
+.education{
+color:#ffcc00;
+font-size:18px;
+font-weight:bold;
+margin-top:10px;
+letter-spacing:1px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="notice">
+⚠ FOR EDUCATIONAL PURPOSES ONLY – SCHOOL PROJECT ⚠
+</div>
+
+<div class="overlay">
+
+<header>
+<h1>🍔 QuickBite Fast Food</h1>
+<p>Hot • Fresh • Delicious</p>
+</header>
+
+<nav>
+<a href="#menu">Menu</a>
+<a href="#order">Order</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="menu">
+
+<h2>Our Menu</h2>
+
+<div class="menu">
+
+<div class="card">
+<img src="https://homefoodie.com.ph/uploads/2024/CLASSIC%20BURGER.jpg">
+<h3>Classic Burger</h3>
+<p class="price">₱120</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550317138-10000687a72b">
+<h3>Cheese Burger</h3>
+<p class="price">₱135</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576107232684-1279f390859f">
+<h3>Crispy Fries</h3>
+<p class="price">₱80</p>
+</div>
+
+<div class="card">
+<img src="https://hot-thai-kitchen.com/wp-content/uploads/2022/09/hat-yai-fried-chicken-blog.jpg">
+<h3>Fried Chicken</h3>
+<p class="price">₱150</p>
+</div>
+
+<div class="card">
+<img src="https://bakerbynature.com/wp-content/uploads/2015/02/Sweet-and-Spicy-Sriracha-Chicken-Wings-0-6.jpg">
+<h3>Chicken Wings</h3>
+<p class="price">₱140</p>
+</div>
+
+<div class="card">
+<img src="https://static.toiimg.com/thumb/75690366.cms?imgsize=1716076&width=800&height=800">
+<h3>Hotdog Sandwich</h3>
+<p class="price">₱90</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4O_govABItT2IXrTpb_ezwpb8HGIcaBOZCg&s">
+<h3>Soft Drinks</h3>
+<p class="price">₱50</p>
+</div>
+
+<div class="card">
+<img src="https://www.keep-calm-and-eat-ice-cream.com/wp-content/uploads/2022/08/Ice-cream-sundae-hero-11.jpg">
+<h3>Ice Cream Sundae</h3>
+<p class="price">₱70</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="order">
+
+<h2>Order Now</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Select Food</label>
+<select>
+<option>Classic Burger - ₱120</option>
+<option>Cheese Burger - ₱135</option>
+<option>Crispy Fries - ₱80</option>
+<option>Fried Chicken - ₱150</option>
+<option>Chicken Wings - ₱140</option>
+<option>Hotdog Sandwich - ₱90</option>
+<option>Soft Drinks - ₱50</option>
+<option>Ice Cream Sundae - ₱70</option>
+</select>
+
+<label>Quantity</label>
+<input type="number" value="1" min="1">
+
+<button type="submit">Place Order</button>
+
+</form>
+
+</section>
+
+<section id="about">
+
+<h2>About QuickBite</h2>
+
+<div class="info-container">
+
+<div class="info-box">
+<h3>About Us</h3>
+<p>
+QuickBite Fast Food offers affordable and delicious meals such as burgers,
+fries, chicken, and drinks. We aim to provide quick service and satisfying
+food for students, families, and friends.
+</p>
+</div>
+
+<div class="info-box">
+<h3>Mission</h3>
+<p>
+To serve high-quality and affordable fast food while providing friendly
+service and a comfortable dining experience.
+</p>
+</div>
+
+<div class="info-box">
+<h3>Vision</h3>
+<p>
+To become one of the most loved fast-food brands through great food,
+excellent service, and happy customers.
+</p>
+</div>
+
+<div class="info-box">
+<h3>Goals</h3>
+<p>
+Expand our menu, maintain food quality, provide excellent service,
+and create a memorable fast-food experience.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<div class="info-container">
+
+<div class="info-box">
+<h3>Phone</h3>
+<p>+63 912 345 6789</p>
+</div>
+
+<div class="info-box">
+<h3>Email</h3>
+<p>quickbitefastfood@example.com</p>
+</div>
+
+<div class="info-box">
+<h3>Address</h3>
+<p>123 Food Street, Mabolo, Cebu City, Philippines</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 QuickBite Fast Food</p>
+<p class="education">FOR EDUCATIONAL PURPOSES ONLY</p>
+</footer>
+
+</div>
+
+</body>
+</html>
